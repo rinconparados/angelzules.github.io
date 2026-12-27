@@ -1,1 +1,289 @@
-Holaa
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angel Zules | Portafolio Tech & Desarrollo Web</title>
+  <meta name="description" content="Portafolio personal de Angel Zules. Desarrollo web moderno, interfaces interactivas y proyectos en GitHub Pages." />
+  <meta name="author" content="Angel Zules" />
+
+  <!-- Tipografías Google Fonts: Plus Jakarta Sans (UI) & JetBrains Mono (Código) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Estilos externos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Fondo de partículas interactivo -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navegación fija con efecto Glassmorphism -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-content">
+      <a href="#hero" class="brand">
+        <span class="brand-bracket">&lt;</span>AngelZules<span class="brand-accent">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#about" data-i18n="nav_about">Sobre mí</a>
+        <a href="#projects" data-i18n="nav_projects">Proyectos</a>
+        <a href="#terminal" data-i18n="nav_terminal">Terminal</a>
+        <a href="#contact" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-lang" id="lang-toggle" type="button" aria-label="Cambiar idioma">EN</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="hero_badge">Disponible para nuevos proyectos</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero_greeting">Hola, soy</span><br />
+            <span class="gradient-text">Angel Zules</span>
+          </h1>
+
+          <div class="typewriter-wrap">
+            <span class="mono-prefix">&gt;_</span>
+            <span id="typewriter" class="typewriter-text"></span>
+            <span class="cursor">|</span>
+          </div>
+
+          <p class="hero-description" data-i18n="hero_desc">
+            Estudiante de Ingeniería de Sistemas y desarrollador enfocado en crear experiencias web rápidas, limpias y con un diseño moderno que resalta.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">Ver proyectos</a>
+            <button type="button" class="btn btn-secondary copy-email-btn" data-email="Zulesangel@gmail.com">
+              <span data-i18n="hero_btn_copy">Copiar correo</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Tarjeta visual tech en el Hero -->
+        <div class="hero-card glass-card reveal">
+          <div class="code-window-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file-name">angelzules.config.js</span>
+          </div>
+          <pre class="code-block"><code><span class="kw">const</span> <span class="var">developer</span> = {
+  <span class="prop">name</span>: <span class="str">"Angel Zules"</span>,
+  <span class="prop">site</span>: <span class="str">"angelzules.github.io"</span>,
+  <span class="prop">role</span>: <span class="str">"Systems Eng. Student &amp; Dev"</span>,
+  <span class="prop">stack</span>: [<span class="str">"HTML5"</span>, <span class="str">"CSS3"</span>, <span class="str">"JavaScript"</span>, <span class="str">"Git"</span>],
+  <span class="prop">featured</span>: <span class="str">"Rinconparados.github.io"</span>,
+  <span class="prop">status</span>: <span class="str">"Building the future 🚀"</span>
+};</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ & STACK -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 01. PROFILE</span>
+          <h2 class="section-title" data-i18n="about_title">Sobre mí</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <p data-i18n="about_p1">
+              Soy <strong>Angel Zules</strong>, Técnico en Sistemas y estudiante de Ingeniería de Sistemas. Me apasiona transformar ideas en aplicaciones web interactivas, cuidando tanto la arquitectura del código como la experiencia visual del usuario.
+            </p>
+            <p data-i18n="about_p2">
+              Mi enfoque combina disciplina, lógica de programación y diseño moderno en tonos oscuros y acentos eléctricos para entregar soluciones funcionales y memorables.
+            </p>
+          </div>
+
+          <div class="glass-card skills-card reveal">
+            <h3 data-i18n="skills_title">Tecnologías y Herramientas</h3>
+            <div class="skills-list">
+              <span class="skill-pill">HTML5</span>
+              <span class="skill-pill">CSS3</span>
+              <span class="skill-pill">JavaScript (ES6+)</span>
+              <span class="skill-pill">Git &amp; GitHub</span>
+              <span class="skill-pill">GitHub Pages</span>
+              <span class="skill-pill">Firebase</span>
+              <span class="skill-pill">Responsive Design</span>
+              <span class="skill-pill">Linux / Networking</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 02. PORTFOLIO</span>
+          <h2 class="section-title" data-i18n="projects_title">Proyectos Destacados</h2>
+          <p class="section-subtitle" data-i18n="projects_subtitle">
+            Una muestra seleccionada de mi trabajo actual. Pronto agregaré nuevos desarrollos.
+          </p>
+        </div>
+
+        <!-- Filtros interactivos -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" data-filter="all" type="button" data-i18n="filter_all">Todos</button>
+          <button class="filter-btn" data-filter="web" type="button" data-i18n="filter_web">Web App</button>
+        </div>
+
+        <!-- Grid de proyectos -->
+        <div class="projects-grid">
+          <!-- Proyecto 1: Rincón para dos -->
+          <article class="project-card glass-card reveal" data-category="web">
+            <div class="project-banner">
+              <div class="banner-overlay">
+                <span class="banner-label">LIVE DEMO</span>
+              </div>
+              <span class="banner-title">Rincón para dos</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="tag-tech">HTML</span>
+                <span class="tag-tech">CSS</span>
+                <span class="tag-tech">JavaScript</span>
+                <span class="tag-tech">GitHub Pages</span>
+              </div>
+
+              <h3 class="project-title">Rinconparados.github.io</h3>
+              <p class="project-desc" data-i18n="proj1_desc">
+                Aplicación web interactiva diseñada para parejas, que incluye un mapa compartido para planificar salidas y minijuegos 1 vs 1 en tiempo real.
+              </p>
+
+              <div class="project-actions">
+                <a href="https://rinconparados.github.io" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="btn_live">
+                  Visitar sitio ↗
+                </a>
+                <button type="button" class="btn btn-outline btn-sm open-modal-btn" data-project="rincon" data-i18n="btn_details">
+                  Detalles
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta de espacio reservado para futuros proyectos -->
+          <article class="project-card glass-card placeholder-card reveal" data-category="web">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon">+</span>
+              <h3 data-i18n="proj_soon_title">Próximo proyecto</h3>
+              <p data-i18n="proj_soon_desc">
+                Actualmente en fase de diseño y desarrollo. Muy pronto disponible aquí y en GitHub.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINI TERMINAL INTERACTIVA -->
+    <section class="section" id="terminal">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 03. INTERACTIVE</span>
+          <h2 class="section-title" data-i18n="term_title">Mini Terminal</h2>
+          <p class="section-subtitle" data-i18n="term_subtitle">
+            Escribe <code>help</code> para ver los comandos disponibles.
+          </p>
+        </div>
+
+        <div class="terminal-window glass-card reveal">
+          <div class="code-window-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file-name">guest@angelzules.github.io:~</span>
+          </div>
+
+          <div class="terminal-body" id="terminal-output">
+            <p class="term-line info">Angel Zules OS v1.0 — Interactive Portfolio Shell</p>
+            <p class="term-line" data-i18n="term_welcome">Escribe <span class="cmd-highlight">help</span> y presiona Enter para explorar.</p>
+          </div>
+
+          <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+            <label for="terminal-input" class="term-prompt">guest@zules:~$ </label>
+            <input type="text" id="terminal-input" placeholder="help | about | projects | contact | clear" spellcheck="false" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box glass-card reveal">
+          <span class="section-tag">// 04. CONTACT</span>
+          <h2 class="section-title" data-i18n="contact_title">¿Tienes una idea o proyecto?</h2>
+          <p class="contact-desc" data-i18n="contact_desc">
+            Estoy disponible para colaborar en proyectos web, freelance o intercambiar ideas tech. Escríbeme directamente a mi correo.
+          </p>
+
+          <div class="email-display">
+            <span id="email-text">Zulesangel@gmail.com</span>
+            <button type="button" class="btn btn-primary copy-email-btn" data-email="Zulesangel@gmail.com" data-i18n="btn_copy_email">
+              Copiar correo
+            </button>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:Zulesangel@gmail.com" class="btn btn-outline" data-i18n="btn_send_mail">Enviar mensaje</a>
+            <a href="https://github.com/angelzules" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> <strong>Angel Zules</strong>. <span data-i18n="footer_rights">Hecho con código limpio y ☕</span></p>
+      <p class="footer-domain">angelzules.github.io</p>
+    </div>
+  </footer>
+
+  <!-- MODAL DE DETALLES DEL PROYECTO -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar modal">&times;</button>
+      <span class="section-tag" id="modal-tag">WEB APP</span>
+      <h3 id="modal-title" class="modal-title"></h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <ul id="modal-features" class="modal-features"></ul>
+      <div class="modal-actions">
+        <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="btn_live">Visitar sitio ↗</a>
+        <button type="button" class="btn btn-outline" id="modal-cancel" data-i18n="btn_close">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST DE NOTIFICACIÓN -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lógica externa -->
+  <script src="script.js"></script>
+</body>
+</html>
